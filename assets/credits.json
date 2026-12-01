@@ -1,0 +1,57 @@
+{
+  "pastel-rosas": {
+    "title": "Pink rose birthday cake",
+    "creator": "Rexness",
+    "creator_url": "https://www.flickr.com/photos/25287507@N02",
+    "license": "by-sa",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/25287507@N02/5919553257",
+    "source": "flickr",
+    "src": "assets/img/pastel-rosas.webp"
+  },
+  "mesa-postres": {
+    "title": "A beautifully arranged dessert table showcases a towering display of colorful macarons surrounded by delicate tea sets and floral decorations at an outdoor event",
+    "creator": "nenad53",
+    "creator_url": "https://www.flickr.com/photos/202780880@N02",
+    "license": "by",
+    "license_version": "2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/202780880@N02/54522537967",
+    "source": "flickr",
+    "src": "assets/img/mesa-postres.webp"
+  },
+  "manos-manga": {
+    "title": "Pastry chef using icing bag",
+    "creator": null,
+    "creator_url": null,
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://www.rawpixel.com/image/5927626/photo-image-public-domain-birthday-person",
+    "source": "rawpixel",
+    "src": "assets/img/manos-manga.webp"
+  },
+  "macarons": {
+    "title": "Colorful macarons stylishly arranged on pastel-colored background",
+    "creator": "joachim353",
+    "creator_url": "https://www.flickr.com/photos/200871156@N06",
+    "license": "pdm",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "foreign_landing_url": "https://www.flickr.com/photos/200871156@N06/55501054546",
+    "source": "flickr",
+    "src": "assets/img/macarons.webp"
+  },
+  "fresas-panna": {
+    "title": "Strawberry Cake Dessert",
+    "creator": null,
+    "creator_url": null,
+    "license": "cc0",
+    "license_version": "1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "foreign_landing_url": "https://www.rawpixel.com/image/5970449/strawberry-cake-dessert",
+    "source": "rawpixel",
+    "src": "assets/img/fresas-panna.webp"
+  }
+}
